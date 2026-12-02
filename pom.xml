@@ -109,10 +109,15 @@
                 <version>1.0.12</version>
                 <scope>runtime</scope>
             </dependency>
-            <dependency>
+			<dependency>
 				<groupId>commons-codec</groupId>
 				<artifactId>commons-codec</artifactId>
 				<version>1.7</version>
+			</dependency>
+			<dependency>
+				<groupId>org.apache.commons</groupId>
+				<artifactId>commons-lang3</artifactId>
+				<version>3.8.1</version>
 			</dependency>
             <dependency>
 				<groupId>commons-httpclient</groupId>
@@ -270,7 +275,7 @@
 			<dependency>
 			    <groupId>mysql</groupId>
 			    <artifactId>mysql-connector-java</artifactId>
-			    <version>5.1.22</version>
+			    <version>5.1.49</version>
 			</dependency>
 			<dependency>
 			    <groupId>org.aspectj</groupId>
